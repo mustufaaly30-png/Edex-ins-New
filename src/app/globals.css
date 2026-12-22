@@ -2766,8 +2766,15 @@ button {
 .figma-canvas .bg-\[\#fbf7f0\] { background-color: #fbf7f0; }
 .figma-canvas .bg-\[\#ffffff0d\] { background-color: #ffffff0d; }
 .figma-canvas .bg-\[\#ffffff52\] { background-color: #ffffff52; }
-.figma-canvas .bg-gradient-to-b { background-image: linear-gradient(to bottom, var(--tw-gradient-from, transparent), var(--tw-gradient-to, transparent)); }
-.figma-canvas .bg-gradient-to-r { background-image: linear-gradient(to right, var(--tw-gradient-from, transparent), var(--tw-gradient-to, transparent)); }
+.figma-canvas .trusted-logos {
+  gap: 149px;
+  flex-wrap: nowrap;
+}
+
+.figma-canvas .h-\[174px\] { height: 174px; }
+
+.figma-canvas .bg-gradient-to-b { background-image: linear-gradient(to bottom, var(--tw-gradient-from, transparent) 0%, var(--tw-gradient-to, transparent) 100%); }
+.figma-canvas .bg-gradient-to-r { background-image: linear-gradient(to right, var(--tw-gradient-from, transparent) 0%, var(--tw-gradient-via, var(--tw-gradient-to, transparent)) var(--tw-gradient-via-pos, 50%), var(--tw-gradient-to, transparent) var(--tw-gradient-to-pos, 100%)); }
 .figma-canvas .bg-white { background-color: #ffffff; }
 .figma-canvas .block { display: block; }
 .figma-canvas .border { border-width: 1px; border-style: solid; }
@@ -2799,15 +2806,15 @@ button {
 .figma-canvas .font-medium { font-weight: 500; }
 .figma-canvas .font-normal { font-weight: 400; }
 .figma-canvas .font-semibold { font-weight: 600; }
-.figma-canvas .from-\[\#071e3b70\] { --tw-gradient-from: #071e3b70; background-image: linear-gradient(var(--tw-grad-dir, to bottom), var(--tw-gradient-from), var(--tw-gradient-via, var(--tw-gradient-to, transparent)), var(--tw-gradient-to, transparent)); }
-.figma-canvas .from-\[\#07534f\] { --tw-gradient-from: #07534f; background-image: linear-gradient(var(--tw-grad-dir, to bottom), var(--tw-gradient-from), var(--tw-gradient-via, var(--tw-gradient-to, transparent)), var(--tw-gradient-to, transparent)); }
-.figma-canvas .from-\[\#102b50\] { --tw-gradient-from: #102b50; background-image: linear-gradient(var(--tw-grad-dir, to bottom), var(--tw-gradient-from), var(--tw-gradient-via, var(--tw-gradient-to, transparent)), var(--tw-gradient-to, transparent)); }
-.figma-canvas .from-\[\#edf4fb\] { --tw-gradient-from: #edf4fb; background-image: linear-gradient(var(--tw-grad-dir, to bottom), var(--tw-gradient-from), var(--tw-gradient-via, var(--tw-gradient-to, transparent)), var(--tw-gradient-to, transparent)); }
-.figma-canvas .from-\[\#eff4f8\] { --tw-gradient-from: #eff4f8; background-image: linear-gradient(var(--tw-grad-dir, to bottom), var(--tw-gradient-from), var(--tw-gradient-via, var(--tw-gradient-to, transparent)), var(--tw-gradient-to, transparent)); }
-.figma-canvas .from-\[\#eff7f6\] { --tw-gradient-from: #eff7f6; background-image: linear-gradient(var(--tw-grad-dir, to bottom), var(--tw-gradient-from), var(--tw-gradient-via, var(--tw-gradient-to, transparent)), var(--tw-gradient-to, transparent)); }
-.figma-canvas .from-\[\#fad17a\] { --tw-gradient-from: #fad17a; background-image: linear-gradient(var(--tw-grad-dir, to bottom), var(--tw-gradient-from), var(--tw-gradient-via, var(--tw-gradient-to, transparent)), var(--tw-gradient-to, transparent)); }
-.figma-canvas .from-\[\#faf8f3\] { --tw-gradient-from: #faf8f3; background-image: linear-gradient(var(--tw-grad-dir, to bottom), var(--tw-gradient-from), var(--tw-gradient-via, var(--tw-gradient-to, transparent)), var(--tw-gradient-to, transparent)); }
-.figma-canvas .from-\[\#fbf4ea\] { --tw-gradient-from: #fbf4ea; background-image: linear-gradient(var(--tw-grad-dir, to bottom), var(--tw-gradient-from), var(--tw-gradient-via, var(--tw-gradient-to, transparent)), var(--tw-gradient-to, transparent)); }
+.figma-canvas .from-\[\#071e3b70\] { --tw-gradient-from: #071e3b70; }
+.figma-canvas .from-\[\#07534f\] { --tw-gradient-from: #07534f; }
+.figma-canvas .from-\[\#102b50\] { --tw-gradient-from: #102b50; }
+.figma-canvas .from-\[\#edf4fb\] { --tw-gradient-from: #edf4fb; }
+.figma-canvas .from-\[\#eff4f8\] { --tw-gradient-from: #eff4f8; }
+.figma-canvas .from-\[\#eff7f6\] { --tw-gradient-from: #eff7f6; }
+.figma-canvas .from-\[\#fad17a\] { --tw-gradient-from: #fad17a; }
+.figma-canvas .from-\[\#faf8f3\] { --tw-gradient-from: #faf8f3; }
+.figma-canvas .from-\[\#fbf4ea\] { --tw-gradient-from: #fbf4ea; }
 .figma-canvas .gap-\[10\.831px\] { gap: 10.831px; }
 .figma-canvas .gap-\[10\.873px\] { gap: 10.873px; }
 .figma-canvas .gap-\[10\.915px\] { gap: 10.915px; }
@@ -3132,8 +3139,8 @@ button {
 .figma-canvas .to-\[\#eff4f800\] { --tw-gradient-to: #eff4f800; }
 .figma-canvas .to-\[\#faf8f300\] { --tw-gradient-to: #faf8f300; }
 .figma-canvas .to-\[\#ffffff00\] { --tw-gradient-to: #ffffff00; }
-.figma-canvas .to-\[45\%\] { --tw-gradient-to: 45%; }
-.figma-canvas .to-\[66\%\] { --tw-gradient-to: 66%; }
+.figma-canvas .to-\[45\%\] { --tw-gradient-to-pos: 45%; }
+.figma-canvas .to-\[66\%\] { --tw-gradient-to-pos: 66%; }
 .figma-canvas .top-\[6px\] { top: 6px; }
 .figma-canvas .top-0 { top: 0; }
 .figma-canvas .tracking-\[-0\.5px\] { letter-spacing: -0.5px; }
@@ -3147,7 +3154,7 @@ button {
 .figma-canvas .via-\[\#102b50cf\] { --tw-gradient-via: #102b50cf; }
 .figma-canvas .via-\[\#eff4f8cf\] { --tw-gradient-via: #eff4f8cf; }
 .figma-canvas .via-\[\#faf8f3cf\] { --tw-gradient-via: #faf8f3cf; }
-.figma-canvas .via-\[18\%\] { --tw-gradient-via: 18%; }
+.figma-canvas .via-\[18\%\] { --tw-gradient-via-pos: 18%; }
 .figma-canvas .w-\[1000px\] { width: 1000px; }
 .figma-canvas .w-\[1030px\] { width: 1030px; }
 .figma-canvas .w-\[1044px\] { width: 1044px; }
