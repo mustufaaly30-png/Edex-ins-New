@@ -2773,6 +2773,145 @@ button {
 
 .figma-canvas .h-\[174px\] { height: 174px; }
 
+/* All Courses interactive filters, search, sort & grid/list view */
+.figma-canvas .ac-search-input {
+  flex: 1;
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 19px;
+  line-height: 29px;
+  color: #102b50;
+}
+
+.figma-canvas .ac-search-input::placeholder {
+  color: #344b63;
+  opacity: 0.78;
+}
+
+.figma-canvas .ac-sort-select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.figma-canvas .ac-list-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease;
+}
+
+.figma-canvas .ac-dynamic-filter-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  width: 282px;
+  cursor: pointer;
+}
+
+.figma-canvas .ac-courses-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 1220px;
+  align-items: stretch;
+}
+
+.figma-canvas .ac-courses-grid[data-view="list"] {
+  flex-direction: column;
+}
+
+.figma-canvas .ac-courses-grid[data-view="list"] .ac-course-card {
+  flex-direction: row !important;
+  width: 1220px !important;
+  height: 184px !important;
+}
+
+.figma-canvas .ac-courses-grid[data-view="list"] .ac-course-card > [data-name="Course photo"] {
+  width: 300px !important;
+  height: 184px !important;
+  flex-shrink: 0;
+}
+
+.figma-canvas .ac-courses-grid[data-view="list"] .ac-course-card > [data-name="Description"] {
+  width: 920px !important;
+  height: 184px !important;
+  padding: 20px 26px !important;
+}
+
+.figma-canvas .ac-courses-grid[data-view="list"] .ac-course-card > [data-name="Description"] > p {
+  width: 100% !important;
+}
+
+.figma-canvas .ac-courses-grid[data-view="list"] .ac-course-card [data-name="Details"] {
+  width: 100% !important;
+}
+
+.figma-canvas .ac-courses-grid[data-view="list"] .ac-course-card [data-name="Divider"] {
+  width: 100% !important;
+}
+
+.figma-canvas .ac-courses-grid[data-view="list"] .ac-course-card [data-name="Credentials"] {
+  width: 100% !important;
+}
+
+.figma-canvas [data-name="Icon / heart"].is-saved img {
+  filter: invert(27%) sepia(92%) saturate(2634%) hue-rotate(339deg) brightness(96%) contrast(92%);
+}
+
+.figma-canvas .ac-empty-state {
+  width: 1220px;
+  min-height: 260px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  background: #f4f7fa;
+  border: 1px dashed #bdcbd8;
+  border-radius: 13px;
+  padding: 40px;
+  text-align: center;
+}
+
+.figma-canvas .ac-empty-title {
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #102b50;
+}
+
+.figma-canvas .ac-empty-desc {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 17px;
+  color: #344b63;
+}
+
+.figma-canvas .ac-empty-btn {
+  margin-top: 8px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background: #102b50;
+  color: #ffffff;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+}
+
 .figma-canvas .bg-gradient-to-b { background-image: linear-gradient(to bottom, var(--tw-gradient-from, transparent) 0%, var(--tw-gradient-to, transparent) 100%); }
 .figma-canvas .bg-gradient-to-r { background-image: linear-gradient(to right, var(--tw-gradient-from, transparent) 0%, var(--tw-gradient-via, var(--tw-gradient-to, transparent)) var(--tw-gradient-via-pos, 50%), var(--tw-gradient-to, transparent) var(--tw-gradient-to-pos, 100%)); }
 .figma-canvas .bg-white { background-color: #ffffff; }
@@ -2872,6 +3011,120 @@ button {
 .figma-canvas .h-\[160px\] { height: 160px; }
 .figma-canvas .h-\[161px\] { height: 161px; }
 .figma-canvas .h-\[174px\] { height: 174px; }
+
+
+
+.figma-canvas .ac-list-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease;
+}
+
+.figma-canvas .ac-dynamic-filter-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  width: 282px;
+  cursor: pointer;
+}
+
+.figma-canvas .ac-courses-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 1220px;
+  align-items: stretch;
+}
+
+.figma-canvas .ac-courses-grid[data-view="list"] {
+  flex-direction: column;
+}
+
+.figma-canvas .ac-courses-grid[data-view="list"] .ac-course-card {
+  flex-direction: row !important;
+  width: 1220px !important;
+  height: 184px !important;
+}
+
+.figma-canvas .ac-courses-grid[data-view="list"] .ac-course-card > [data-name="Course photo"] {
+  width: 300px !important;
+  height: 184px !important;
+  flex-shrink: 0;
+}
+
+.figma-canvas .ac-courses-grid[data-view="list"] .ac-course-card > [data-name="Description"] {
+  width: 920px !important;
+  height: 184px !important;
+  padding: 20px 26px !important;
+}
+
+.figma-canvas .ac-courses-grid[data-view="list"] .ac-course-card > [data-name="Description"] > p {
+  width: 100% !important;
+}
+
+.figma-canvas .ac-courses-grid[data-view="list"] .ac-course-card [data-name="Details"] {
+  width: 100% !important;
+}
+
+.figma-canvas .ac-courses-grid[data-view="list"] .ac-course-card [data-name="Divider"] {
+  width: 100% !important;
+}
+
+.figma-canvas .ac-courses-grid[data-view="list"] .ac-course-card [data-name="Credentials"] {
+  width: 100% !important;
+}
+
+.figma-canvas [data-name="Icon / heart"].is-saved img {
+  filter: invert(27%) sepia(92%) saturate(2634%) hue-rotate(339deg) brightness(96%) contrast(92%);
+}
+
+.figma-canvas .ac-empty-state {
+  width: 1220px;
+  min-height: 260px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  background: #f4f7fa;
+  border: 1px dashed #bdcbd8;
+  border-radius: 13px;
+  padding: 40px;
+  text-align: center;
+}
+
+.figma-canvas .ac-empty-title {
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #102b50;
+}
+
+.figma-canvas .ac-empty-desc {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 17px;
+  color: #344b63;
+}
+
+.figma-canvas .ac-empty-btn {
+  margin-top: 8px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background: #102b50;
+  color: #ffffff;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+}
 .figma-canvas .h-\[175px\] { height: 175px; }
 .figma-canvas .h-\[176px\] { height: 176px; }
 .figma-canvas .h-\[180px\] { height: 180px; }
