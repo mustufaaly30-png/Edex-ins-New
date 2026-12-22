@@ -250,9 +250,11 @@ button {
   left: clamp(20px, 6.35vw, 122px);
   width: 232px;
   height: 110px;
-  z-index: 3;
+  z-index: 10;
   display: flex;
   align-items: center;
+  cursor: pointer;
+  pointer-events: auto;
 }
 
 .nav-brand img {
@@ -874,15 +876,112 @@ button {
   z-index: 2;
 }
 
+.domain-card--muslim .domain-details {
+  top: 176px;
+}
+
 .domain-card--healthcare .domain-details,
 .domain-card--community .domain-details,
 .domain-card--professional .domain-details {
   left: 11.47%; /* 53 / 462 */
 }
 
+.domain-card--healthcare .domain-details {
+  top: 202px;
+}
+
+.domain-card--community .domain-details {
+  top: 154px;
+}
+
+.domain-card--professional .domain-details {
+  top: 191px;
+}
+
 .domain-icon {
   width: 50px;
   height: 50px;
+}
+
+.domain-logo-lockup {
+  position: relative;
+  display: block;
+  flex-shrink: 0;
+}
+
+.domain-logo-lockup img {
+  display: block;
+  max-width: none;
+}
+
+.domain-logo--muslim {
+  width: 148.711px;
+  height: 100px;
+}
+
+.domain-logo--muslim .domain-logo-emblem {
+  position: absolute;
+  top: 0;
+  left: 39.41px;
+  width: 70.011px;
+  height: 74.482px;
+}
+
+.domain-logo--muslim .domain-logo-wordmark {
+  position: absolute;
+  top: 77.83px;
+  left: 0;
+  width: 148.711px;
+  height: 22.169px;
+}
+
+.domain-logo--healthcare {
+  width: 142.653px;
+  height: 72px;
+}
+
+.domain-logo--healthcare img {
+  width: 142.653px;
+  height: 72px;
+}
+
+.domain-logo--community {
+  width: 119.887px;
+  height: 122.072px;
+}
+
+.domain-logo--community .domain-logo-star {
+  position: absolute;
+  top: 0;
+  left: 21.37px;
+  width: 76.78px;
+  height: 77.161px;
+}
+
+.domain-logo--community .domain-logo-community-word {
+  position: absolute;
+  top: 83.31px;
+  left: 0;
+  width: 119.887px;
+  height: 9.305px;
+}
+
+.domain-logo--community .domain-logo-community-edex {
+  position: absolute;
+  top: 97.79px;
+  left: 10.8px;
+  width: 98.168px;
+  height: 24.287px;
+}
+
+.domain-logo--professional {
+  width: 76.78px;
+  height: 77.161px;
+}
+
+.domain-logo--professional img {
+  width: 76.78px;
+  height: 77.161px;
 }
 
 .domain-title {
@@ -923,7 +1022,7 @@ button {
 }
 
 /* ==========================================================================
-   TRUSTED BY LEADING ORGANIZATIONS (Figma 7:155 — 1920 x 146)
+   TRUSTED BY LEADING ORGANIZATIONS (Figma 7:155 — 1920 x 174)
    ========================================================================== */
 
 .trusted {
@@ -931,13 +1030,13 @@ button {
 }
 
 .trusted-inner {
-  min-height: 146px;
+  min-height: 174px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 28px;
-  padding-top: 28px;
-  padding-bottom: 28px;
+  padding-top: 21px;
+  padding-bottom: 21px;
 }
 
 .trusted-heading {
@@ -960,16 +1059,66 @@ button {
 .trusted-logos {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  flex: 1;
-  gap: 28px;
+  justify-content: flex-end;
+  gap: clamp(32px, 7.76vw, 149px);
   flex-wrap: wrap;
 }
 
-.trusted-logos img {
-  height: 70px;
-  width: auto;
+.trusted-logo-wfc {
+  display: block;
+  width: 140px;
+  height: 132px;
   object-fit: contain;
+  flex-shrink: 0;
+}
+
+.trusted-logo-iim {
+  display: block;
+  width: 431px;
+  height: 132px;
+  object-fit: cover;
+  flex-shrink: 0;
+  max-width: 100%;
+}
+
+.trusted-logo-mcw-wrap {
+  position: relative;
+  width: 110px;
+  height: 132px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.trusted-logo-mcw-wrap img {
+  position: absolute;
+  top: -3.41%;
+  left: -10.97%;
+  width: 121.94%;
+  height: 106.82%;
+  max-width: none;
+}
+
+@media (max-width: 1024px) {
+  .trusted-logos {
+    justify-content: center;
+    gap: 28px 40px;
+  }
+
+  .trusted-logo-iim {
+    width: auto;
+    height: 92px;
+    object-fit: contain;
+  }
+
+  .trusted-logo-wfc {
+    width: auto;
+    height: 96px;
+  }
+
+  .trusted-logo-mcw-wrap {
+    width: 82px;
+    height: 98px;
+  }
 }
 
 /* ==========================================================================
@@ -1860,6 +2009,8 @@ button {
 }
 
 .footer-brand-box {
+  position: relative;
+  z-index: 2;
   width: 222px;
   height: 120px;
   background: var(--white);
@@ -1868,6 +2019,7 @@ button {
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+  cursor: pointer;
 }
 
 .footer-brand-box img {
